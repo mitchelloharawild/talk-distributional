@@ -12,6 +12,13 @@ format:
 filters:
   - custom-callouts
 callout-appearance: simple
+pagetitle: "Statistical computing with vectorised operations on distributions"
+date: 2024-07-09
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "useR! 2024"
+slides-hub:
+  slug: user2024
 ---
 
 ```{r}
