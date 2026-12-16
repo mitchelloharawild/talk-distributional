@@ -19,6 +19,7 @@ citation:
   event-title: "useR! 2024"
 slides-hub:
   slug: user2024
+  video: https://www.youtube.com/watch?v=iM_6_tqTBSg
 ---
 
 ```{r}
