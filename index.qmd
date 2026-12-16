@@ -18,7 +18,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "useR! 2024"
 image: preview.jpg
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: user2024
   video: https://www.youtube.com/watch?v=iM_6_tqTBSg
 ---
