@@ -17,6 +17,7 @@ date: 2024-07-09
 author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "useR! 2024"
+image: preview.jpg
 slides-hub:
   slug: user2024
   video: https://www.youtube.com/watch?v=iM_6_tqTBSg
